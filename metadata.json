@@ -1,0 +1,5 @@
+{
+  "name": "LocalRead",
+  "description": "Offline-first, 100% local read-it-later article archive, reader, and highlight vault.",
+  "requestFramePermissions": []
+}
